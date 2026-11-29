@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828 214" width="828" height="214">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0 H0 V20" fill="none" stroke="#141b24"/></pattern>
+<filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="828" height="214"><feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#ffffff" flood-opacity="0.55"/></filter>
+<clipPath id="panel"><rect width="828" height="214" rx="10"/></clipPath>
+</defs>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+.live { stroke-dasharray: 10 8; animation: flow 0.9s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -18; } }
+@media (prefers-reduced-motion: reduce) { .live { animation: none; } }
+</style>
+<g clip-path="url(#panel)">
+<rect width="828" height="214" fill="#0b0f14"/>
+<rect width="828" height="214" fill="url(#grid)"/>
+<rect x="24" y="16" width="350" height="187" rx="8" fill="#1b222c" stroke="#05070a" stroke-width="2"/><path d="M25 47 V25 a8 8 0 0 1 8 -8 H365 a8 8 0 0 1 8 8 V47 Z" fill="#1f5f8b"/><text x="36" y="37" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start">Get Developer Info</text><text x="36" y="75.5" font-size="12.5" font-weight="400" fill="#9aa4af" text-anchor="start">Role</text><text x="162" y="75.5" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Solo Game Developer</text><circle cx="356" cy="71" r="5.5" fill="#f472b6"/><text x="36" y="102.5" font-size="12.5" font-weight="400" fill="#9aa4af" text-anchor="start">Engine</text><text x="162" y="102.5" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Unreal Engine 5</text><circle cx="356" cy="98" r="5.5" fill="#56d4dd"/><text x="36" y="129.5" font-size="12.5" font-weight="400" fill="#9aa4af" text-anchor="start">Languages</text><text x="162" y="129.5" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">C++, C#, Python</text><circle cx="356" cy="125" r="5.5" fill="#bc8cff"/><text x="36" y="156.5" font-size="12.5" font-weight="400" fill="#9aa4af" text-anchor="start">Coding Since</text><text x="162" y="156.5" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">2021</text><circle cx="356" cy="152" r="5.5" fill="#8ddb6a"/><text x="36" y="183.5" font-size="12.5" font-weight="400" fill="#9aa4af" text-anchor="start">Studying</text><text x="162" y="183.5" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Software Engineering</text><circle cx="356" cy="179" r="5.5" fill="#f472b6"/><text x="420" y="62" font-size="16" font-weight="400" fill="#c9d1d9" text-anchor="start">I work alone on design, code, and environments.</text><text x="420" y="88" font-size="16" font-weight="400" fill="#c9d1d9" text-anchor="start">Right now most of my time goes into Kinetic, the</text><text x="420" y="114" font-size="16" font-weight="400" fill="#c9d1d9" text-anchor="start">engine I want my next games to run on.</text>
+</g>
+<rect x="0.5" y="0.5" width="827" height="213" rx="10" fill="none" stroke="#30363d"/>
+</svg>
